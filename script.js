@@ -1,0 +1,1 @@
+document.getElementById("formulario-contacto").addEventListener("submit", e => { e.preventDefault(); alert("Mensaje enviado"); });
